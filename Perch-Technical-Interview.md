@@ -1,4 +1,3 @@
-# Perch Technical Interview
 
 The technical interview involves creating a basic web app to manage a list of tasks. This web app will be composed of a simple ExpressJS API and an Angular app. The exercise can be done as take-home exercise or done in-person at the time of the interview (your choice).
 
